@@ -17,7 +17,7 @@ GPS Tracker website client built with [React](https://react.dev/) and [Vite](htt
 $ pnpm install
 ```
 
-Create `.env` variables based on `.env.example`.
+Create `.env` and `.env.production` variables based on `.env.example`.
 
 ## Compile and run the project
 
@@ -41,3 +41,4 @@ $ pnpm run lint
 # type-check
 $ pnpm run check
 ```
+
